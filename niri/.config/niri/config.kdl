@@ -1,7 +1,0 @@
-// Master configuration for Niri
-include "autostart.kdl"
-include "input.kdl"
-include "layout.kdl"
-include "animations.kdl"
-include "rules.kdl"
-include "keybinds.kdl"

@@ -1,3 +1,0 @@
-```
-sudo nixos-generate-config
-```
